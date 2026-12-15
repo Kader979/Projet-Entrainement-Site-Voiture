@@ -52,8 +52,8 @@ img { display: block; max-width: 100%; }
   background-position: center;
 }
 
-.hero-temerario { background-image: url("images/temerario.webp"); }
-.hero-revuelto  { background-image: url("images/revuelto.webp"); }
+.hero-temerario { background-image: url("images/lamborghini-temerario-5.webp"); }
+.hero-revuelto  { background-image: url("images/Lamborghini-Revuelto_2.jpg.webp"); }
 
 .hero-content {
   position: relative;       

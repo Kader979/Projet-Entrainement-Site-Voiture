@@ -1,4 +1,4 @@
-* {
+{
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -6,20 +6,138 @@
 
 body {
     font-family: Arial, sans-serif;
-    background-color: #fff;
-    color: #111;
+    color:brown;
+    background-color: #e6a6a6;
 }
 
 a {
     text-decoration: none;
     color: inherit;
+
 }
 
-ul {
-    list-style: none;
+ul{
+    list-style:none;
 }
 
 img {
+    max_width:100%;
     display: block;
-    max-width: 100%;
+
 }
+
+.header {
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    padding:30px 10%;
+
+}
+
+.menu-link {
+    color:rgb(33, 68, 12)
+}
+
+.hero {
+    display:flex;
+    align-items:center;
+    min-height:400px;
+    padding:50px 8%;
+    background-size:cover;
+    background-position:center;
+}
+
+.hero-temerario {
+    background-image: url("images/Temerario-Spider.webp");
+}
+
+.hero-revuelto {
+    background-image: url("images/Gallardo.webp")
+}
+
+.hero-content {
+    max-width: 500 px;
+}
+
+.hero-content h1,
+.hero-content h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.button {
+    display: inline-block;
+    padding: 12px 25px;
+    background-color: #222;
+    color: white;
+    border-radius: 3px;
+}
+
+.gallery {
+    padding: 60px 5%;
+}
+
+.gallery-title {
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 35px;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.gallery-item img {
+    height: 220px;
+    object-fit: cover;
+}
+
+.footer {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    padding: 50px 5%;
+    background-color: #222;
+    color: white;
+}
+
+.footer-column h2 {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.footer-column li {
+    margin-bottom: 12px;
+}
+
+.footer-column a {
+    color: #ccc;
+}
+
+@media screen and (max-width: 1280px) {
+    .hero {
+        min-height: 400px;
+    }
+}
+
+@media screen and (max-width: 992px) {
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero-content h1,
+    .hero-content h2 {
+        font-size: 28px;
+    }

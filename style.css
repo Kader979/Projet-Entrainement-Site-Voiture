@@ -21,7 +21,7 @@ ul{
 }
 
 img {
-    max_width:100%;
+    max-width:100%;
     display: block;
 
 }
@@ -45,6 +45,8 @@ img {
     padding:50px 8%;
     background-size:cover;
     background-position:center;
+    background-repeat: no-repeat;
+    overflow: hidden;
 }
 
 .hero-temerario {
@@ -56,7 +58,7 @@ img {
 }
 
 .hero-content {
-    max-width: 500 px;
+    max-width: 500px;
 }
 
 .hero-content h1,
